@@ -76,9 +76,14 @@ medical_insurance/
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
-   cd medical_insurance
-   ```
+git clone https://github.com/nischal-027/medical-insurance-premium-prediction.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd medical-insurance-premium-prediction
+```
 
 2. **Create and activate a virtual environment**
 
